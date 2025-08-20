@@ -1,0 +1,15 @@
+test/capture
+bak/
+image_acquisition/
+laser/laser_value
+*.log
+*.json
+
+*/*.log
+logs/
+
+*.log*
+bak/
+laser/*
+image_acquisition/*
+test/*.log*

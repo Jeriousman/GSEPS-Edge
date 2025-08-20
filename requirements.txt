@@ -1,0 +1,9 @@
+pandas
+boto3
+pika
+numpy==1.26.4
+opencv-python==4.9.0.80
+pyserial
+/usr/local/share/ids/bindings/python/wheel/ids_peak-1.7.3.0-cp37-abi3-linux_x86_64.whl
+/usr/local/share/ids/bindings/python/wheel/ids_peak_afl-1.4.0.0-cp37-abi3-linux_x86_64.whl
+/usr/local/share/ids/bindings/python/wheel/ids_peak_ipl-1.11.0.0-cp39-cp39-linux_x86_64.whl 

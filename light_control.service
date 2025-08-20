@@ -1,0 +1,13 @@
+[Unit]
+Description=gseps light control
+
+[Service]
+WorkingDirectory=/home/sdt/Workspace/app
+Environment=PATH=/etc/sdt/venv/gseps-env/bin:$PATH
+ExecStart=/etc/sdt/venv/gseps-env/bin/python light_control.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
+	
