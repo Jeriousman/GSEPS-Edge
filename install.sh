@@ -1,4 +1,8 @@
 #!/bin/bash
+mkdir /home/sdt/Workspace/app/logs
+mkdir /home/sdt/Workspace/app/laser
+mkdir -p /home/sdt/Workspace/app/image_acquisition/capture
+
 sudo apt install -y ethtool net-tools wakeonlan openssh-server build-essential curl vim libqt5core5a libqt5gui5 libqt5widgets5 libqt5quick5 qml-module-qtquick-window2 qml-module-qtquick2 qml-module-qtquick-dialogs qml-module-qtquick-controls qml-module-qtquick-layouts libusb-1.0-0 libqt5multimedia5 cmake gtk2-engines-pixbuf qtbase5-dev qtdeclarative5-dev
 
 sudo apt update
